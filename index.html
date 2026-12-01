@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honda Vision Pro — Entrar</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles/styles/login.css">
+    <script src="js/login.js" defer></script>
+</head>
+
+<body>
+    <main class="auth-page">
+        <section class="auth-section" aria-labelledby="auth-heading">
+            <header class="auth-header">
+                <a href="#" class="brand-lockup" aria-label="Honda Vision Pro">
+                    <span class="brand-primary">HONDA</span>
+                    <span class="brand-separator" aria-hidden="true"></span>
+                    <span class="brand-secondary">Vision Pro</span>
+                </a>
+            </header>
+
+            <section class="auth-content">
+                <header class="auth-intro">
+                    <h1 id="auth-heading" class="h1">Bem-vindo ao futuro.</h1>
+                    <p class="subtitle">Sua próxima jornada começa aqui.</p>
+                </header>
+
+                <form class="auth-form" action="#" method="post" novalidate>
+                    <fieldset class="auth-fieldset">
+                        <legend class="sr-only">Credenciais de acesso</legend>
+
+                        <div class="form-field">
+                            <label for="email" class="label-text">Endereço de e-mail</label>
+                            <div class="input-wrapper">
+                                <input type="email" id="email" name="email" class="form-input"
+                                    placeholder="seu@email.com" autocomplete="email" required>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="password" class="label-text">Senha</label>
+                            <div class="input-wrapper">
+                                <input type="password" id="password" name="password" class="form-input"
+                                    placeholder="Digite sua senha" autocomplete="current-password" required>
+                                <button type="button" class="password-toggle" aria-label="Mostrar senha"
+                                    aria-controls="password" aria-pressed="false">
+                                    <i data-lucide="eye" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                            <div class="field-actions">
+                                <a href="pages/recuperacao.html" class="caption-text forgot-password-link">Esqueceu sua senha?</a>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <button type="submit" class="btn-primary button-text">
+                        <span>Entrar na plataforma</span>
+                        <i data-lucide="arrow-right" aria-hidden="true"></i>
+                    </button>
+                </form>
+
+                <div class="auth-divider" role="separator" aria-label="Ou continue com">
+                    <span class="divider" aria-hidden="true"></span>
+                    <span class="helper-text">Ou continue com</span>
+                    <span class="divider" aria-hidden="true"></span>
+                </div>
+
+                <div class="social-auth-group" role="group" aria-label="Opções de autenticação alternativa">
+                    <button type="button" class="btn-social button-text">
+                        <i class="bi bi-google" aria-hidden="true"></i>
+                        <span>Google</span>
+                    </button>
+                    <button type="button" class="btn-social button-text">
+                        <i class="bi bi-apple" aria-hidden="true"></i>
+                        <span>Apple</span>
+                    </button>
+                </div>
+
+                <p class="auth-signup caption-text">
+                    Ainda não tem uma conta?
+                    <a href="pages/cadrasto.html" class="signup-link">Criar conta</a>
+                </p>
+            </section>
+
+            <footer class="auth-footer">
+                
+
+                <div class="footer-meta">
+                    <nav class="footer-nav" aria-label="Links institucionais">
+                        <ul class="footer-links">
+                            <li><a href="#" class="helper-text">Privacidade</a></li>
+                            <li><a href="#" class="helper-text">Termos de uso</a></li>
+                            <li><a href="#" class="helper-text">Ajuda</a></li>
+                        </ul>
+                    </nav>
+                    
+                </div>
+            </footer>
+        </section>
+
+        <section class="showcase-section" aria-labelledby="showcase-heading">
+            <header class="showcase-header">
+                <p class="partnership-badge caption-text">
+                    <span class="partnership-brand">HONDA</span>
+                    <span class="partnership-symbol" aria-hidden="true">×</span>
+                    <span class="partnership-partner">Apple</span>
+                </p>
+                <h2 id="showcase-heading" class="h2">Inteligência que acompanha cada caminho.</h2>
+                <p class="subtitle">Uma nova visão de mobilidade.</p>
+            </header>
+
+            <figure class="vehicle-showcase">
+                <img src="images/Experiência Civic.png"
+                    alt="Honda Civic moderno em acabamento metálico escuro estacionado em ambiente minimalista"
+                    class="vehicle-image">
+               
+                </figcaption>
+            </figure>
+
+            <footer class="showcase-footer">
+            </footer>
+        </section>
+    </main>
+
+</body>
+
+</html>
