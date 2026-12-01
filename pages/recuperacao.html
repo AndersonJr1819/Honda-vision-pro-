@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Honda Vision Pro — Recuperar acesso</title>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="recovery.js" defer></script>
+  <link rel="stylesheet" href="../styles/styles/recuperacao.css">
+  <script src="../js/recuperacao.js" defer></script>
+</head>
+<body>
+  <main class="recovery-page">
+    <section class="recovery-section" aria-labelledby="recovery-heading">
+      <header class="recovery-header">
+        <a href="index.html" class="brand-lockup" aria-label="Honda Vision Pro">
+          <span class="brand-primary">HONDA</span>
+          <span class="brand-separator" aria-hidden="true"></span>
+          <span class="brand-secondary">Vision Pro</span>
+        </a>
+      </header>
+
+      <section class="recovery-content">
+        <div class="recovery-request-state" data-recovery-state="request">
+          <header class="recovery-intro">
+            <h1 id="recovery-heading" class="h1">Recupere seu acesso</h1>
+            <p class="subtitle">Não se preocupe. Vamos ajudar você a recuperar o acesso à sua conta.</p>
+          </header>
+
+          <form class="recovery-form" action="#" method="post" novalidate>
+            <fieldset class="recovery-fieldset">
+              <legend class="sr-only">Solicitação de recuperação de senha</legend>
+
+              <div class="form-field">
+                <label for="recovery-email" class="label-text">Endereço de e-mail</label>
+                <div class="input-wrapper">
+                  <input
+                    type="email"
+                    id="recovery-email"
+                    name="email"
+                    class="form-input"
+                    placeholder="Digite seu e-mail cadastrado"
+                    autocomplete="email"
+                    required
+                    aria-required="true"
+                  >
+                </div>
+              </div>
+            </fieldset>
+
+            <button type="submit" class="btn-primary button-text">
+              <span class="btn-label">Enviar instruções</span>
+            </button>
+          </form>
+        </div>
+
+        <section
+          class="recovery-confirmation-state"
+          data-recovery-state="confirmation"
+          aria-labelledby="confirmation-heading"
+          aria-live="polite"
+          hidden
+        >
+          <header class="recovery-intro">
+            <h2 id="confirmation-heading" class="h1">Verifique seu e-mail</h2>
+            <p class="subtitle">Se existir uma conta associada ao endereço informado, você receberá instruções para redefinir sua senha.</p>
+          </header>
+
+          <div class="confirmation-actions">
+            <a href="index.html" class="back-to-login-link caption-text">Voltar ao login</a>
+          </div>
+        </section>
+      </section>
+
+      <footer class="recovery-footer">
+        <p class="recovery-login caption-text">
+          <a href="../index.html" class="back-to-login-link">Voltar ao login</a>
+        </p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
