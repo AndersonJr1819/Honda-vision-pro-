@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Honda Vision Pro — Criar conta</title>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="register.js" defer></script>
+  <link rel="stylesheet" href="../styles/styles/cadrasto.css">
+  <script src="../js/cadrasto.js" defer></script>
+  <link rel="shortcut icon" href="../images/H.png" type="image/x-icon">
+</head>
+<body>
+  <main class="register-page">
+    <section class="register-section" aria-labelledby="register-heading">
+      <header class="register-header">
+        <a href="index.html" class="brand-lockup" aria-label="Honda Vision Pro">
+          <span class="brand-primary">HONDA</span>
+          <span class="brand-separator" aria-hidden="true"></span>
+          <span class="brand-secondary">Vision Pro</span>
+        </a>
+      </header>
+
+      <section class="register-content">
+        <header class="register-intro">
+          <h1 id="register-heading" class="h1">Crie sua conta</h1>
+          <p class="subtitle">Comece sua experiência com uma nova visão de mobilidade.</p>
+        </header>
+
+        <form class="register-form" action="#" method="post" novalidate>
+          <fieldset class="register-fieldset">
+            <legend class="sr-only">Dados de cadastro</legend>
+
+            <div class="form-field">
+              <label for="full-name" class="label-text">Nome completo</label>
+              <div class="input-wrapper">
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  class="form-input"
+                  placeholder="Como você se chama?"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                >
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="email" class="label-text">Endereço de e-mail</label>
+              <div class="input-wrapper">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="seu@email.com"
+                  autocomplete="email"
+                  required
+                  aria-required="true"
+                >
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="password" class="label-text">Senha</label>
+              <div class="input-wrapper">
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  class="form-input"
+                  placeholder="Crie uma senha segura"
+                  autocomplete="new-password"
+                  required
+                  aria-required="true"
+                  aria-describedby="password-requirements"
+                >
+                <button
+                  type="button"
+                  class="password-toggle"
+                  aria-label="Mostrar senha"
+                  aria-controls="password"
+                  aria-pressed="false"
+                  data-toggle-password="password"
+                  data-icon-show="eye"
+                  data-icon-hide="eye-off"
+                >
+                  <i data-lucide="eye" aria-hidden="true"></i>
+                </button>
+              </div>
+
+              <div class="password-requirements" id="password-requirements" aria-label="Requisitos da senha">
+                <ul class="password-requirements-list">
+                  <li class="password-requirement helper-text" data-requirement="length">Pelo menos 8 caracteres</li>
+                  <li class="password-requirement helper-text" data-requirement="casing">Letras maiúsculas e minúsculas</li>
+                  <li class="password-requirement helper-text" data-requirement="number-symbol">Ao menos um número e um símbolo</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="confirm-password" class="label-text">Confirmar senha</label>
+              <div class="input-wrapper">
+                <input
+                  type="password"
+                  id="confirm-password"
+                  name="confirmPassword"
+                  class="form-input"
+                  placeholder="Digite sua senha novamente"
+                  autocomplete="new-password"
+                  required
+                  aria-required="true"
+                >
+                <button
+                  type="button"
+                  class="password-toggle"
+                  aria-label="Mostrar confirmação de senha"
+                  aria-controls="confirm-password"
+                  aria-pressed="false"
+                  data-toggle-password="confirm-password"
+                  data-icon-show="eye"
+                  data-icon-hide="eye-off"
+                >
+                  <i data-lucide="eye" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </fieldset>
+
+          <button type="submit" class="btn-primary button-text">
+            <span class="btn-label">Criar minha conta</span>
+            <i data-lucide="arrow-right" aria-hidden="true"></i>
+          </button>
+        </form>
+
+        <p class="terms-agreement helper-text">
+          Ao criar sua conta, você concorda com os
+          <a href="#termos-de-uso" class="agreement-link" data-placeholder-route="terms">Termos de uso</a>
+          e a
+          <a href="#politica-de-privacidade" class="agreement-link" data-placeholder-route="privacy">Política de privacidade</a>.
+        </p>
+      </section>
+
+      <footer class="register-footer">
+        <p class="register-login caption-text">
+          Já tem uma conta?
+          <a href="../index.html" class="login-link">Entrar</a>
+        </p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
